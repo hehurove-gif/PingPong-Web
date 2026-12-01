@@ -57,4 +57,4 @@ El sitio es estático y se publica con GitHub Pages desde este repositorio.
 
 ## Autor
 
-Hecho por [Hetor](https://hetor.hehurove.workers.dev/es).
+Hecho por [hetor.dev](https://hetor.dev).
